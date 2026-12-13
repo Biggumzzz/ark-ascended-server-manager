@@ -16,14 +16,41 @@ time, because the app is not code-signed. Choose **Keep**, then **More info** an
 
 ## What it does
 
+**Run your servers**
+
 - Installs and updates the server through SteamCMD, with a progress bar
-- Start, restart and shut down with a countdown and in-game warnings
+- Start, restart and shut down with a countdown; players are warned in game and the world is saved first
+- Several servers side by side, each with its own profile; start, restart or shut down all of them at once
+- A home page that shows every server at a glance: status, map, players, uptime, CPU, memory, port, cluster,
+  game mode, restart times, mods, updates and backups
+- Keeps watching your servers from the tray when you close the window
+
+**Keep them running by themselves**
+
+- Automatic game updates: checks Steam, warns players, saves, updates and starts the server again
+- Restarts on a daily schedule, and restarts a server that goes down
+- Scheduled world backups, with restore and wipe
+
+**Set them up**
+
 - The main game settings in plain language, with search; tick a setting to write it, untick to remove it
 - Mods by CurseForge project ID
-- Live players and chat, kick and ban
-- World backups, restore and wipe; scheduled restarts; restart after a crash
-- Several servers side by side, each with its own profile
-- Keeps watching your servers from the tray when you close the window
+- Clusters, for moving characters, items and dinos between your servers, on one PC or across several
+- Admin list and whitelist, with one-click adding of players who are online
+- Export a server's setup and load it into another
+
+**Players**
+
+- Live players and chat, kick, ban and unban
+- Send chat messages and admin commands
+
+**Discord**
+
+- A status card for each server: one message in your channel that always shows its current state, players and map
+- Event messages when a server starts, comes online, stops, goes down, is about to restart, or is updated
+
+**The app itself**
+
 - Tells you when a new version is out, shows what changed, and updates itself
 
 ## Requirements
@@ -37,7 +64,7 @@ time, because the app is not code-signed. Choose **Keep**, then **More info** an
 ## Using it
 
 Closing the window does not close the app: it stays by the clock and keeps watching your servers, so crash recovery,
-scheduled restarts and backups carry on. Click its icon to open the window again. To close it completely, right-click
+scheduled restarts, automatic updates, backups and Discord messages carry on. Click its icon to open the window again. To close it completely, right-click
 the icon and choose **Quit**. Your servers keep running either way.
 
 ## Updates
@@ -58,7 +85,8 @@ asks whether to remove your settings as well. Your servers' own files and backup
 ## Privacy
 
 No account, no sign-in and no tracking. The app connects to Valve to download the server, to Microsoft only if you
-install the Visual C++ runtime from it, and to GitHub to check for a new version.
+install the Visual C++ runtime from it, and to GitHub to check for a new version. It sends messages to Discord
+only if you give it a webhook address, and only to that address.
 
 ## Disclaimer
 
