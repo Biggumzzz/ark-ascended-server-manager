@@ -21,22 +21,27 @@ time, because the app is not code-signed. Choose **Keep**, then **More info** an
 - Installs and updates the server through SteamCMD, with a progress bar
 - Start, restart and shut down with a countdown; players are warned in game and the world is saved first
 - Several servers side by side, each with its own profile; start, restart or shut down all of them at once
-- A home page that shows every server at a glance: status, map, players, uptime, CPU, memory, port, cluster,
-  game mode, mods, updates and backups
-- Coming up and Recent activity lists: what is scheduled next, and what your servers have just done
-- Notices when something needs you: a game update is out, a server went down, or a backup failed
+- A home page that shows every server at a glance, one bar each: its name and in-game name, status, map, players,
+  uptime, CPU, memory, next restart or update, and cluster
+- Needs manual attention: one board for anything the manager cannot sort out itself, such as a server that keeps
+  going down, a failed backup, or a game update for a server that does not update itself
+- Activity for each server, or all of them: everything coming up in the next 7 days and everything that happened
+  in the last 30, with filters and search
+- Switch from one server to another from any page
 - Keeps watching your servers from the tray when you close the window
 
 **Keep them running by themselves**
 
 - Automatic game updates: checks Steam, warns players, saves, updates and starts the server again
-- Restarts on a daily schedule, and restarts a server that goes down
+- Restarts on a daily schedule, and always restarts a server that goes down
 - Postpone or cancel a single scheduled restart, and skip one automatically when the server restarted recently
+- Postpone a game update that is about to restart a server, as often as you need
 - Opens with Windows if you want it to, and starts the servers you choose
 
 **Protect your worlds**
 
 - Scheduled backups to a folder you choose, on another drive if you like, with restore
+- A backup just before each game update, if you want one
 - Auto-save restore points: roll a world back to one of the game's own recent saves
 - Wipe a world when you want a fresh start
 
