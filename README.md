@@ -19,7 +19,8 @@ time, because the app is not code-signed. Choose **Keep**, then **More info** an
 **Run your servers**
 
 - Installs and updates the server through SteamCMD, with a progress bar
-- Start, restart and shut down with a countdown; players are warned in game and the world is saved first
+- Start, restart and shut down with a countdown; players are warned in the game's chat and the world is saved first
+- Update and verify the game's files during a restart, with one tick
 - Several servers side by side, each with its own profile; start, restart or shut down all of them at once
 - A home page that shows every server at a glance, one bar each: its name and in-game name, status, map, players,
   uptime, CPU, memory, next restart or update, and cluster
@@ -34,7 +35,8 @@ time, because the app is not code-signed. Choose **Keep**, then **More info** an
 
 - Automatic game updates: checks Steam, warns players, saves, updates and starts the server again
 - Restarts on a daily schedule, and always restarts a server that goes down
-- Postpone or cancel a single scheduled restart, and skip one automatically when the server restarted recently
+- Postpone or cancel a single scheduled restart, put it back if you change your mind, and skip one automatically
+  when the server restarted recently
 - Postpone a game update that is about to restart a server, as often as you need
 - Opens with Windows if you want it to, and starts the servers you choose
 
@@ -56,7 +58,8 @@ time, because the app is not code-signed. Choose **Keep**, then **More info** an
 
 **Players**
 
-- Live players and chat, kick, ban and unban
+- A live game feed with chat, joins and server events, and the manager's own log beside it
+- Online players with kick, ban and unban
 - Send chat messages and admin commands
 
 **Discord**
