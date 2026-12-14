@@ -21,13 +21,14 @@ time, because the app is not code-signed. Choose **Keep**, then **More info** an
 - Installs and updates the server through SteamCMD, with a progress bar
 - Start, restart and shut down with a countdown; players are warned in the game's chat and the world is saved first
 - Update and verify the game's files during a restart, with one tick
+- Update / Verify a stopped server straight from its bar on the home page
 - Several servers side by side, each with its own profile; start, restart or shut down all of them at once
 - A home page that shows every server at a glance, one bar each: its name and in-game name, status, map, players,
   uptime, CPU, memory, next restart or update, and cluster
 - Needs manual attention: one board for anything the manager cannot sort out itself, such as a server that keeps
   going down, a failed backup, or a game update for a server that does not update itself
-- Activity for each server, or all of them: everything coming up in the next 7 days and everything that happened
-  in the last 30, with filters and search
+- Activity for each server, or all of them: everything coming up in the next 24 hours and everything that happened
+  in the last 24, with filters and search
 - Switch from one server to another from any page
 - Keeps watching your servers from the tray when you close the window
 
