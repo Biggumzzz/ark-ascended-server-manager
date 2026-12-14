@@ -31,6 +31,7 @@ time, because the app is not code-signed. Choose **Keep**, then **More info** an
   in the last 24, with filters and search
 - Switch from one server to another from any page
 - Keeps watching your servers from the tray when you close the window
+- A clean, modern look with subtle movement between pages, which turns off if Windows is set to show fewer animations
 
 **Keep them running by themselves**
 
