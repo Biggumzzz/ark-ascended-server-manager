@@ -61,7 +61,9 @@ time, because the app is not code-signed. Choose **Keep**, then **More info** an
 
 - A live game feed with chat, joins and server events, and the manager's own log beside it
 - Online players with kick, ban and unban
+- Recently seen: everyone who left in the last 7 days, so you can still ban them or copy their ID
 - Send chat messages and admin commands
+- Scheduled chat messages, such as your Discord link or the rules, sent every 15 minutes to every 3 hours
 
 **Discord**
 
