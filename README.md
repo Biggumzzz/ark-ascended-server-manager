@@ -53,7 +53,8 @@ time, because the app is not code-signed. Choose **Keep**, then **More info** an
 **Set them up**
 
 - The main game settings in plain language, with search; tick a setting to write it, untick to remove it
-- See at a glance what you have changed: a count for each section, the game's default beside every value, a "Ticked only" view, and Save and restart
+- See at a glance what you have changed: a count for each section, the game's default beside every value and a "Ticked only" view
+- Crossplay: choose which players can join, PC on Steam, PC on the Microsoft Store or Game Pass, Xbox and PlayStation
 - Mods by CurseForge project ID
 - Clusters, for moving characters, items and dinos between your servers, on one PC or across several
 - Admin list and whitelist, with players who are online offered as you type
