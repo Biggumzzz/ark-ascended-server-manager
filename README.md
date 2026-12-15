@@ -25,6 +25,7 @@ time, because the app is not code-signed. Choose **Keep**, then **More info** an
 - Several servers side by side, each with its own profile; start, restart or shut down all of them at once
 - A home page that shows every server at a glance, one bar each: its name and in-game name, status, map, players,
   uptime, CPU, memory, next restart or update, and cluster
+- The address players join with on every server bar, copied with one click
 - Needs manual attention: one board for anything the manager cannot sort out itself, such as a server that keeps
   going down, a failed backup, or a game update for a server that does not update itself
 - Activity for each server, or all of them: everything coming up in the next 24 hours and everything that happened
