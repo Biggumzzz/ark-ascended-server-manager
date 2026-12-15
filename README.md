@@ -57,7 +57,8 @@ time, because the app is not code-signed. Choose **Keep**, then **More info** an
 - Clusters, for moving characters, items and dinos between your servers, on one PC or across several
 - Admin list and whitelist, with players who are online offered as you type
 - Search in every long list: settings, mods, admins, whitelist and banned players
-- Export a server's setup and load it into another
+- Copy settings from one server to another, choosing exactly which parts: gameplay, mods, admins and bans, schedules, messages and more. Names, the map, ports and passwords are never copied
+- Export a server's setup to a file and import it elsewhere, with the same choice of parts
 
 **Players**
 
